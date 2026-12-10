@@ -3074,6 +3074,7 @@ Testing is the process of assessing that all parts of the program behave as expe
 -   [Best practices, tools, and guidelines for backend development](https://github.com/Sairyss/backend-best-practices)
 -   [Resources related to distributed systems, system design, microservices, scalability, and performance](https://github.com/Sairyss/system-design-patterns)
 -   [System Design 101: Explain complex systems using visuals and simple terms](https://github.com/ByteByteGoHq/system-design-101)
+-   [Grokking System Design: free system design patterns, interview questions, and cheat sheets](https://github.com/design-gurus/grokking-system-design)
 
 <p></p>
 <div align="center">Made with 💙</div>
